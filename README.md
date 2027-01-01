@@ -1,6 +1,6 @@
 ![Ankit Singh — Applied AI and Data Science, animated neural-network banner](./ankit-ai-portfolio-banner.gif)
 
-**Applied AI & Data Science • Machine Learning • Deep Learning • Computer Vision**
+**Data Analytics • Data Science • Machine Learning • Deep Learning • Computer Vision • Generative AI**
 
 [Projects](#selected-projects) · [Learning lab](#additional-projects-and-learning) · [Technical toolkit](#technical-toolkit) · [Research interests](#research-interests)
 
@@ -23,6 +23,12 @@ I completed a three-month Data Analyst internship at Unified Mentor, where I dev
 | [PolarGrid AI](https://github.com/AnkitSingh1827/PolarGrid-AI-Antarctic-Microgrid-Energy-Management) | Antarctic microgrid forecasting and simulated dispatch optimization with XGBoost, Pyomo, PPO and SAC. |
 | [Retinal Imaging](https://github.com/AnkitSingh1827/AI-Based-Retinal-Imaging-and-Ophthalmic-Screening-System) | Explainable EfficientNetB0 transfer-learning experiment using retinal fundus images; research and education only, not clinical diagnosis. |
 | [ShipAlert](https://github.com/AnkitSingh1827/ShipAlert---AI-Early-Warning-System-for-Shipment-Delays) | Shipment delay risk prediction and monitoring with Python, scikit-learn, Flask, React and SQLite. |
+
+### Generative AI applications
+
+| Project | Technical focus |
+| --- | --- |
+| [Smart Campus One-Stop Assistant](https://github.com/AnkitSingh1827/Smart-Campus-One-Stop-Assistant) | React/Vite campus-service demo with Gemini API-powered conversational assistance, local campus-knowledge fallback, student and admin interfaces, and browser-persisted state. |
 
 ### Data analytics and business intelligence
 
@@ -49,7 +55,8 @@ Toronto Ferry and Nassau Candy were built during my Data Analyst internship.
 | Machine learning | scikit-learn, XGBoost, feature engineering, model evaluation, time-series forecasting |
 | Deep learning & computer vision | PyTorch, TensorFlow/Keras, CNNs, Vision Transformers, object detection, transfer learning, Grad-CAM |
 | Deployment & development | FastAPI, Flask, React, SQLite, Git, GitHub, Jupyter |
-| Current learning focus | Generative AI, LLMs, NLP, RAG, LangChain, LangGraph, Agentic AI and MCP |
+| Generative AI applications | Gemini API, conversational context, local knowledge fallback, React/Vite |
+| Current learning focus | LLM engineering, NLP, RAG, LangChain, LangGraph, Agentic AI and MCP |
 
 ## Learning and recognition
 
