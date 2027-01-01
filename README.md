@@ -1,4 +1,4 @@
-# Ankit Singh
+![Ankit Singh — Applied AI and Data Science, animated neural-network banner](./ankit-ai-portfolio-banner.gif)
 
 **Applied AI & Data Science | Machine Learning | Deep Learning | Computer Vision**
 
@@ -7,6 +7,8 @@ B.Tech Computer Science student at Centurion University of Technology and Manage
 I completed a three-month Data Analyst internship at Unified Mentor, where I developed interactive analytics dashboards for operational and business datasets.
 
 [LinkedIn](https://www.linkedin.com/in/ankit-singh257/) · [GitHub repositories](https://github.com/AnkitSingh1827?tab=repositories)
+
+![Animated AI development workflow: data, model, evaluate, explain, deploy](./ankit-ai-development-workflow.gif)
 
 ## Selected projects
 
